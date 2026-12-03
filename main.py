@@ -1,5 +1,5 @@
 import os,json,urllib.request as R
-I=10**9;BUD=12000;NN=[0];HH=[0]
+I=10**9;BUD=20000;NN=[0];HH=[0]
 def fr(i):r=i//4;return 2*(i%4)+(r&1),r
 def sq(f,r):return r*4+f//2
 S=[[] for _ in range(32)];J=[[] for _ in range(32)]
